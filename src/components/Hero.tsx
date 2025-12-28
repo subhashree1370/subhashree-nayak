@@ -5,7 +5,7 @@ export default function Hero() {
     <section id="about" className="min-h-screen flex items-center justify-center bg-gradient-to-br from-gray-900 to-black text-white px-4">
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
         <div>
-          <h1 className="text-5xl md:text-7xl font-bold mb-4">SUBHASHREENAYAK</h1>
+          {/* <h1 className="text-5xl md:text-7xl font-bold mb-4">SUBHASHREE NAYAK</h1> */}
           <h2 className="text-2xl md:text-3xl font-light mb-6">BUILDING SCALABLE CLOUD SYSTEMS</h2>
           <div className="mb-6">
             <p className="text-lg font-semibold">EXPERIENCE</p>
